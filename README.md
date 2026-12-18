@@ -38,15 +38,6 @@ Live Website: https://appversal-orpin.vercel.app/
 - Functional preview close/reopen behavior
 - Responsive desktop, tablet, and mobile layouts
 
-## Live link
-
-The project has not been deployed yet, so there is currently no live demo URL.
-
-When deployed, add the URL here:
-
-```text
-Live demo: https://your-deployment-url.example
-```
 
 ## Demo
 
