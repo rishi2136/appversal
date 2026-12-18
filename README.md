@@ -4,6 +4,11 @@ AppVersal is a responsive, client-side survey campaign builder. It lets campaign
 
 The application includes dynamic survey content, conditional navigation, visual styling controls, local media uploads, and a live preview that updates as the campaign is edited.
 
+```text
+Demo: https://drive.google.com/file/d/1fcvpBdd13ZD2hx9Xp0mE5rnvebBoYoD7/view?usp=sharing
+Live Website: https://appversal-orpin.vercel.app/ 
+```
+
 ## Tech stack
 
 - React 19
@@ -15,6 +20,7 @@ The application includes dynamic survey content, conditional navigation, visual 
 - Lucide React icons
 - Lottie Web for Lottie JSON previews
 - Vitest and React Testing Library
+
 
 ## Features
 
